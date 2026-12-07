@@ -1,0 +1,40 @@
+/* Trình chiếu: co giãn khung 1920×1080 vừa màn hình */
+html, body { margin: 0; height: 100%; background: #111412; overflow: hidden; }
+body { font-family: 'Be Vietnam Pro', Arial, sans-serif; }
+
+#viewport { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+#stage { width: 1920px; height: 1080px; position: relative; flex: none; transform-origin: center center; }
+#stage > section,
+.thumb section { position: absolute; inset: 0; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; display: none !important; }
+#stage > section.active,
+.thumb section.active { display: flex !important; }
+section aside { display: none !important; }
+
+/* thanh tiến độ và số trang */
+#progress { position: fixed; left: 0; bottom: 0; height: 4px; background: #01AE42; transition: width .3s ease; z-index: 5; }
+#hint { position: fixed; right: 16px; bottom: 12px; color: #8a948d; font-size: 13px; opacity: 0; transition: opacity .4s; z-index: 5; pointer-events: none; }
+body.show-hint #hint { opacity: 1; }
+
+/* ghi chú khi tập (phím N) */
+#notes { position: fixed; left: 0; right: 0; bottom: 0; max-height: 40vh; overflow: auto; background: rgba(17,20,18,.94); color: #F4F7F5;
+  font-size: 20px; line-height: 1.55; padding: 20px 28px 28px; box-sizing: border-box; display: none; z-index: 6; }
+body.show-notes #notes { display: block; }
+
+/* chế độ người nói (?presenter) */
+body.presenter #viewport, body.presenter #progress { display: none; }
+#presenter { display: none; }
+body.presenter { overflow: auto; background: #1A1E1B; color: #F4F7F5; }
+body.presenter #presenter { display: grid; grid-template-columns: 1.6fr 1fr; grid-template-rows: auto 1fr; gap: 20px; padding: 20px; box-sizing: border-box; min-height: 100vh; }
+.thumb { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; background: #000; }
+.thumb .inner { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.thumb * { animation: none !important; }
+.p-label { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #8a948d; margin: 0 0 8px; }
+.p-side { display: flex; flex-direction: column; gap: 16px; }
+.p-clock { display: flex; gap: 24px; align-items: baseline; }
+.p-clock b { font-size: 44px; font-variant-numeric: tabular-nums; }
+.p-clock span { color: #8a948d; font-size: 18px; }
+.p-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.p-btns button { background: #2B312D; color: #F4F7F5; border: 1px solid #3A433D; border-radius: 8px; padding: 10px 16px; font: inherit; font-size: 16px; cursor: pointer; }
+.p-btns button:hover { background: #343B36; }
+#p-notes { grid-column: 1 / -1; font-size: 26px; line-height: 1.6; background: #232825; border-radius: 10px; padding: 20px 28px; white-space: pre-wrap; }
+#p-end { display: none; align-items: center; justify-content: center; height: 100%; color: #8a948d; font-size: 20px; }
