@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170"><rect width="300" height="170" rx="16" fill="#1B2440"/>
+<circle cx="252" cy="40" r="22" fill="#F2E7B8"/><circle cx="262" cy="34" r="20" fill="#1B2440"/>
+<polygon points="40.0,64.0 41.6,67.8 45.7,68.1 42.6,70.8 43.5,74.9 40.0,72.7 36.5,74.9 37.4,70.8 34.3,68.1 38.4,67.8" fill="#F2E7B8"/><polygon points="120.0,18.0 121.1,20.5 123.8,20.8 121.7,22.6 122.4,25.2 120.0,23.8 117.6,25.2 118.3,22.6 116.2,20.8 118.9,20.5" fill="#F2E7B8"/><polygon points="200.0,55.0 201.3,58.2 204.8,58.5 202.1,60.7 202.9,64.0 200.0,62.2 197.1,64.0 197.9,60.7 195.2,58.5 198.7,58.2" fill="#F2E7B8"/>
+<rect x="70" y="62" width="130" height="80" rx="8" fill="#DDE3DF" stroke="#0F1428" stroke-width="3"/>
+<rect x="78" y="70" width="114" height="64" fill="#FFFFFF"/>
+<line x1="78" y1="80" x2="192" y2="80" stroke="#C9D6CF" stroke-width="1.5"/><line x1="78" y1="90" x2="192" y2="90" stroke="#C9D6CF" stroke-width="1.5"/><line x1="78" y1="100" x2="192" y2="100" stroke="#C9D6CF" stroke-width="1.5"/><line x1="78" y1="110" x2="192" y2="110" stroke="#C9D6CF" stroke-width="1.5"/><line x1="78" y1="120" x2="192" y2="120" stroke="#C9D6CF" stroke-width="1.5"/><line x1="78" y1="130" x2="192" y2="130" stroke="#C9D6CF" stroke-width="1.5"/><line x1="100" y1="70" x2="100" y2="134" stroke="#C9D6CF" stroke-width="1.5"/><line x1="124" y1="70" x2="124" y2="134" stroke="#C9D6CF" stroke-width="1.5"/><line x1="148" y1="70" x2="148" y2="134" stroke="#C9D6CF" stroke-width="1.5"/><line x1="172" y1="70" x2="172" y2="134" stroke="#C9D6CF" stroke-width="1.5"/>
+<text x="135" y="106" text-anchor="middle" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="800" font-size="20" fill="#C8413B">#N/A</text>
+<path d="M54 146 L216 146 L206 156 L64 156Z" fill="#B9C2BC" stroke="#0F1428" stroke-width="3" stroke-linejoin="round"/>
+<path d="M226 120 L226 152 Q226 160 236 160 L254 160 Q264 160 264 152 L264 120Z" fill="#FFFFFF" stroke="#0F1428" stroke-width="3"/>
+<path d="M264 128 Q278 130 276 140 Q274 148 264 146" fill="none" stroke="#0F1428" stroke-width="3"/>
+<path d="M238 112 Q234 104 240 98 M250 112 Q246 104 252 98" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="18" y="38" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="800" font-size="18" fill="#F2C14E">23:47</text>
+</svg>
