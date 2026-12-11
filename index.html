@@ -8,6 +8,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/deck.css">
+<style>
+/* Slide 2: chỉ tô xanh đáp án A sau khi bấm hiện đáp án */
+#quiz .quiz-opts div { transition: border-color .4s ease, background-color .4s ease, opacity .4s ease; }
+#quiz .quiz-opts .right { border-color: #3A433D; background: transparent; }
+#quiz:has(.answer.visible) .quiz-opts .right { border-color: #01AE42; background: rgba(1,174,66,.14); }
+#quiz:has(.answer.visible) .quiz-opts div:not(.right) { opacity: .4; }
+</style>
 <link rel="stylesheet" href="assets/player.css">
 </head>
 <body>
